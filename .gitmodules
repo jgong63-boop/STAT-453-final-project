@@ -1,0 +1,3 @@
+[submodule "external/scDeepSim"]
+	path = external/scDeepSim
+	url = https://github.com/LangtianM/scDeepSim.git

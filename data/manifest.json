@@ -1,0 +1,13 @@
+{
+  "dataset": "scIB human pancreas",
+  "filename": "human_pancreas_norm_complexBatch.h5ad",
+  "download_url": "https://ndownloader.figshare.com/files/24539828",
+  "source_url": "https://doi.org/10.6084/m9.figshare.12420968",
+  "article_version_checked": 8,
+  "file_id": 24539828,
+  "size_bytes": 315955785,
+  "md5": "5aa155652b998c90395a0c9bd731b4b3",
+  "cell_type_column": "celltype",
+  "batch_column": "tech",
+  "counts_layer": "counts"
+}

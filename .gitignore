@@ -1,0 +1,17 @@
+# Public datasets are downloaded separately; do not commit large files.
+data/*
+!data/README.md
+!data/manifest.json
+*.h5ad
+*.part
+# Local environments and generated experiment artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+results/
+checkpoints/
+lightning_logs/
+wandb/
+.env
