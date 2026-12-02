@@ -115,3 +115,9 @@ Windows 下将激活命令替换为 `.venv\Scripts\activate`。如需在 NVIDIA 
 - 已检查上游代码版本及上述两个生成接口。
 - 已在准备本仓库时下载并校验胰腺数据；该大文件仅存在于准备者的本地目录，不包含在 Git 历史中。
 - 尚未安装并验证完整训练环境，也尚未运行本项目模型实验。
+
+## 期末实验结果
+
+[18 次运行的完整指标](results/final/results.csv) · [跨种子汇总](results/final/summary.csv) · [九类细胞的覆盖率和误差](results/final/per_type.csv) · [验证集训练轮数对照](results/final/validation_comparison.csv)
+
+训练目标占比为 20%、10%、5%，固定训练细胞名单，在种子 42、43、44 下配对比较高斯先验和潜空间扩散。每个方法设置生成 10,000 个细胞。每类生成少于 30 个时对应误差及固定权重整体误差留空。

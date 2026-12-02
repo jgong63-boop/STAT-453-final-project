@@ -1,0 +1,10 @@
+{
+  "epochs": 600,
+  "timesteps": 1000,
+  "ddim_steps": 50,
+  "validation_scores": {
+    "120": 1.0,
+    "600": 0.31623237801419285
+  },
+  "rule": "Lowest mean of target mean and variance MAE ratios relative to 120 epochs, equally weighting both endpoints. Tie favors 120."
+}
